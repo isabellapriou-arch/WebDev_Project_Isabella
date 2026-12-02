@@ -11,11 +11,15 @@ document.getElementById("contactForm").addEventListener("submit", function(event
         alert("Please enter a valid name.");
         event.preventDefault();
         return;
-    }
-    if (!email.includes("@") || !email.includes(".")) {
-        alert("Please enter a valid email.");
-        event.preventDefault();
-        return;
+    
+    // Check email
+let emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+if (!emailRegex.test(email)) {
+    alert("Please enter a valid email address.");
+    event.preventDefault();
+    return;
+    
     }
 
     if (service == "") {
