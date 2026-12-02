@@ -11,6 +11,8 @@ document.getElementById("contactForm").addEventListener("submit", function(event
         alert("Please enter a valid name.");
         event.preventDefault();
         return;
+
+    }
     
     // Check email
 let emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
