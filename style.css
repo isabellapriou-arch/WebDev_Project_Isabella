@@ -1,0 +1,188 @@
+/* Basic styling for the main and blog pages */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff8fb;
+}
+
+/* Header, article and footer */
+
+header, article, footer {
+    max-width: 900px;
+    margin: 0 auto 24px;
+}
+
+header {
+    padding: 24px;
+    text-align: center;
+    background-color: #f4dce8;
+    border-radius: 8px;
+}
+
+h1, h2, h3 {
+    color: #713d59;
+}
+
+/* Navigation using Flexbox */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto 24px;
+    padding: 12px;
+    background-color: #f8eaf1;
+    border-radius: 8px;
+}
+
+/* Links and hover effect */
+
+a {
+    color: #8b4568;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #54263f;
+    text-decoration: underline;
+}
+
+/* Article and images */
+
+article {
+    display: flex;
+    flex-wrap: wrap;
+text-align: center;
+}
+
+article img {
+display: block;
+width: 55%;
+min-width: 200px;
+max-width: 450px;
+height: auto;
+margin: 0 auto 12px;
+border: 5px solid #ecb7bf;
+border-radius: 8px;
+}
+
+
+.card {
+width: 300px;
+max-width: 100%;
+margin: 0 auto;
+padding: 15px;
+border: 1px solid #ead3df;
+border-radius: 8px;
+background-color: white;
+text-align: center;
+}
+
+.card img {
+width: 100%;
+height: auto;
+display: block;
+margin: 0 auto;
+}
+
+/* Button */
+
+.button {
+display: inline-block;
+padding: 10px 24px;
+background-color: #c86487;
+color: white;
+border-radius: 6px;
+transition: background-color 0.3s;
+}
+
+.button:hover {
+background-color: #713d59;
+color: white;
+text-decoration: none;
+}
+
+/* Footer */
+
+footer {
+padding: 16px;
+text-align: center;
+background-color: #f4dce8;
+border-radius: 8px;
+}
+
+/* Centre headings */
+
+#home, #more {
+text-align: center;
+}
+
+/* DESKTOP */
+
+@media screen and (min-width: 1025px) {
+body {
+padding: 30px;
+}
+
+article img {
+width: 55%;
+}
+}
+
+/* TABLET */
+
+@media screen and (min-width: 600px) and (max-width: 1024px) {
+body {
+padding: 20px;
+}
+
+article img {
+width: 70%;
+}
+
+nav {
+gap: 15px;
+}
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 599px) {
+body {
+padding: 12px;
+}
+
+header {
+padding: 16px;
+}
+
+nav {
+flex-direction: column;
+align-items: center;
+gap: 8px;
+}
+
+article img {
+width: 100%;
+min-width: 0;
+}
+
+.card {
+width: 100%;
+}
+
+h1 {
+font-size: 26px;
+}
+}
