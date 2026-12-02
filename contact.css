@@ -37,14 +37,3 @@ button:hover {
     background-color: #d6a9bf;
 }
 
-nav {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    max-width: 900px;
-    margin: 0 auto 24px;
-    padding: 12px;
-    background-color: #f8eaf1;
-    border-radius: 8px;
-}
